@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Tajaajila Koo Online</title>
+  <style>
+    body { font-family: Arial; background-color: #f9f9f9; margin: 0; padding: 0; }
+    header { background-color: #1a73e8; color: white; padding: 30px 20px; text-align: center; }
+    header h1 { margin: 0; font-size: 2.5em; }
+    header p { font-size: 1.2em; }
+
+    nav { background-color: #0f5bb5; padding: 10px 0; text-align: center; }
+    nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+
+    section { max-width: 900px; margin: 30px auto; background-color: white; padding: 20px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+
+    h2 { color: #1a73e8; }
+
+    ul { list-style-type: square; margin-left: 20px; }
+
+    .button {
+      display: inline-block;
+      padding: 10px 20px;
+      margin-top: 10px;
+      background-color: #1a73e8;
+      color: white;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer { text-align: center; padding: 20px; background-color: #eee; margin-top: 30px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Baga Nagaan Dhuftan!</h1>
+    <p>Tajaajila koo online argadhu - Web, Translation, Assignment barreessuu</p>
+  </header>
+
+  <nav>
+    <a href="#services">Tajaajiloota</a>
+    <a href="#payment">Payment</a>
+    <a href="#contact">Qunnamtii</a>
+  </nav>
+
+  <section id="services">
+    <h2>Tajaajiloota</h2>
+    <ul>
+      <li>Web hojjedha</li>
+      <li>Translation Afaan Oromo - English</li>
+      <li>Assignment barreessuu / editing</li>
+    </ul>
+  </section>
+
+  <section id="payment">
+    <h2>Payment (Telebirr / CBE Birr)</h2>
+    <p>Payment gochuuf:</p>
+    <ul>
+      <li>Telebirr: 09xxxxxxxx</li>
+      <li>CBE Birr: 09xxxxxxxx</li>
+    </ul>
+    <a href="#" class="button">Payment gochuuf</a>
+  </section>
+
+  <section id="contact">
+    <h2>Qunnamtii</h2>
+    <p>Telegram: @UsernameKeeti</p>
+    <p>Phone / WhatsApp: 09xxxxxxxx</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Tajaajila Koo. Hundumtuu mirkaneeffame.</p>
+  </footer>
+</body>
+</html>
